@@ -135,7 +135,7 @@ button {
 button:hover {
     transform: translateY(-7px);
     transition: 0.5s;
-    background-color: rgba(228, 63, 178, 0.637);
+    background-color: rgb(81, 173, 212);
     color: white;
     box-shadow: 0px 15px 20px rgba(8, 25, 61, 0.541);
 }
